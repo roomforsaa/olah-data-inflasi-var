@@ -1,0 +1,3 @@
+Ordo terpilih: 1 (aturan=bic)
+Ordo AIC=0, BIC=0, lag maksimum yang diuji=9.
+Jika BIC memilih 0, dipakai min_lags karena VAR(0) bukan model autoregresi multivariat.
