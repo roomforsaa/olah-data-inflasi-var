@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Proyeksi Indeks Harga Kebutuhan Enam Kota dengan Model VAR"
+type: software
+authors:
+  - name: roomforsaa
+version: 0.1.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/roomforsaa/olah-data-inflasi-var"
