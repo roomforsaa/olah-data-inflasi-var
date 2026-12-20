@@ -208,6 +208,14 @@ make test
 
 Hasil ulang dihasilkan secara deterministik dengan data dan seed tetap.
 
+### Verifikasi akhir
+
+Lihat `docs/verifikasi.md` untuk detail perintah dan keluaran. Ringkasnya:
+`pytest -q` meloloskan 18 tes, `ruff check .` lulus, entry point
+`scripts/run_experiment.py` dijalankan ulang, dan metrik out-of-sample
+direkomputasi secara independen dari `forecasts_holdout.csv` dengan hasil yang
+sama persis. Bukti perhitungan `CALC-011` mencatat rekomputasi tersebut.
+
 ## Hasil eksperimen
 
 ### 10.1 Uji 2023: level IHK
