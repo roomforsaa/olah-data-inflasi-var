@@ -2,15 +2,15 @@
 
 Dokumen ini mencatat hasil verifikasi akhir proyek
 `olah-data-inflasi-var` pada 21 Desember 2026 (WIB). Semua perintah dijalankan
-dari root proyek dengan interpreter
-`/home/syntropy/Documents/skripsi-kan/.venv/bin/python`.
+Dari root proyek dengan interpreter virtualenv proyek
+(`.venv/bin/python`).
 
 ## 1. Uji dan linter
 
 ```bash
 cd olah-data-inflasi-var
-/home/syntropy/Documents/skripsi-kan/.venv/bin/python -m pytest -q
-/home/syntropy/Documents/skripsi-kan/.venv/bin/python -m ruff check .
+.venv/bin/python -m pytest -q
+.venv/bin/python -m ruff check .
 ```
 
 Hasil yang diamati:
@@ -21,7 +21,7 @@ Hasil yang diamati:
 ## 2. Entry point eksperimen
 
 ```bash
-/home/syntropy/Documents/skripsi-kan/.venv/bin/python scripts/run_experiment.py
+.venv/bin/python scripts/run_experiment.py
 ```
 
 Keluaran ringkas:
@@ -62,9 +62,9 @@ Skill dihitung dari RMSE, bukan MAE:
 
 ## 4. Bukti perhitungan
 
-Bukti utuh untuk rekomputasi ini tersedia di
-`CALC-011-metrik-out-of-sample-12-bulan-var-1-dan-naive-pada-enam-kota/proof.pdf`
-dalam workspace skripsi, dengan metadata `CALC-011` dan status `verified`.
+Bukti utuh untuk rekomputasi ini tersedia pada berkas
+`CALC-011-metrik-out-of-sample-12-bulan-var-1-dan-naive-pada-enam-kota/proof.pdf`,
+dengan metadata `CALC-011` dan status `verified`.
 
 ## 5. Keterbatasan
 

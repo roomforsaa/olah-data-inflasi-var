@@ -1,7 +1,5 @@
 # Proyeksi Indeks Harga Kebutuhan Enam Kota dengan Model VAR
 
-**Draf laporan skripsi** — bukan artikel jurnal terbitan.
-
 ## Abstrak
 
 Penelitian ini meramal indeks harga kebutuhan (IHK) enam kota Indonesia —
