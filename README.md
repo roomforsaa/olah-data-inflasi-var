@@ -6,10 +6,9 @@ Data kerja berisi 146 bulan, Januari 2014–Februari 2026. Nilai dalam data adal
 persentase perubahan bulan-ke-bulan; level IHK dibangun lagi dengan basis
 Januari 2014 = 100.
 
-Ini bagian dari laporan skripsi, bukan artikel jurnal yang terbitan. Hasil utama
-adalah evaluasi out-of-sample 12 bulan (2023) dan ramalan 12 bulan setelah data
-terakhir (Maret 2026–Februari 2027). Ramalan tidak dievaluasi dan tidak
-disertai interval kredibilitas.
+Hasil utama adalah evaluasi out-of-sample 12 bulan (2023) dan ramalan 12 bulan
+setelah data terakhir (Maret 2026–Februari 2027). Ramalan tidak dievaluasi dan
+tidak disertai interval kredibilitas.
 
 ## Hasil uji 2023
 
@@ -103,9 +102,9 @@ Hasil ulang deterministik dengan data dan konfigurasi tetap. Lihat
   nilai hilang. Sel berisi persentase perubahan bulan-ke-bulan; misalnya `0.79`
  berarti kenaikan 0,79% pada bulan tersebut.
 - `data/raw/df_flipped.xlsx`: workbook sumber dari notebook asli.
-- Sumber asli adalah unggahan Google Sheets yang dirujuk notebook asli. Verifikasi
-  dulu apakah nilai tersebut IHK, inflasi rata-rata rumah tangga, atau besaran
-  lain sebelum dipakai dalam laporan formal, serta periksa ketentuan lisensinya.
+- Data IHK dikumpulkan dari website BPS Jawa Tengah. Verifikasi definisi
+  (IHK atau besaran lain) dan ketentuan lisensi sebelum dipakai dalam laporan
+  formal.
 - `data/README.md` berisi rincian pembuatan indeks dan catatan lisensi.
 
 Data perubahan bulanan ini bukan level IHK resmi. Level yang ada di hasil
